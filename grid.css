@@ -1,0 +1,155 @@
+/* Estilos generales del body */
+body {
+
+    /* Color de fondo oscuro */
+    background-color: #1e1e1e;
+
+    /* Color del texto */
+    color: white;
+
+    /* Tipo de letra */
+    font-family: Arial, sans-serif;
+
+    /* Espacio interno alrededor de toda la página */
+    padding: 20px;
+}
+
+/* Estilo del título principal */
+h1 {
+
+    /* Convierte el texto en mayúsculas */
+    text-transform: uppercase;
+
+    /* Tamaño de letra */
+    font-size: 22px;
+}
+
+/* Espacio entre cada sección */
+section {
+
+    /* Margen inferior */
+    margin-bottom: 40px;
+}
+
+/* Estilo de títulos h2 */
+h2 {
+
+    /* Elimina margen inferior */
+    margin-bottom: 0;
+}
+
+/* Estilo de párrafos */
+p {
+
+    /* Espacio superior pequeño */
+    margin-top: 5px;
+}
+
+/* Estilos compartidos de contenedores */
+.contenedor,
+.dashboard {
+
+    /* Fondo gris */
+    background-color: #444;
+
+    /* Espaciado interno */
+    padding: 20px;
+
+    /* Ancho fijo */
+    width: 300px;
+}
+
+/* Estilos de las cajas */
+.contenedor div,
+.dashboard div {
+
+    /* Ancho de cada caja */
+    width: 15px;
+
+    /* Alto de cada caja */
+    height: 15px;
+
+    /* Borde blanco */
+    border: 2px solid white;
+}
+
+/* ================================================= */
+/* EJERCICIO 1 */
+/* ================================================= */
+
+.ejercicio1 {
+
+    /* Activa CSS Grid */
+    display: grid;
+
+    /* Crea 3 columnas */
+    /* repeat(3, 15px) = 3 columnas de 15px */
+    grid-template-columns: repeat(3, 15px);
+
+    /* Espacio entre cajas */
+    gap: 10px;
+}
+
+/* ================================================= */
+/* EJERCICIO 2 */
+/* ================================================= */
+
+.ejercicio2 {
+
+    /* Activa Grid */
+    display: grid;
+
+    /* Crea 2 columnas */
+    grid-template-columns: repeat(2, 15px);
+
+    /* Espacio entre filas y columnas */
+    gap: 10px;
+}
+
+/* ================================================= */
+/* EJERCICIO 3 */
+/* ================================================= */
+
+.galeria {
+
+    /* Activa Grid */
+    display: grid;
+
+    /* Crea 2 columnas */
+    grid-template-columns: repeat(2, 150px);
+
+    /* Espacio entre imágenes */
+    gap: 15px;
+}
+
+/* Estilo de imágenes */
+.galeria img {
+
+    /* Ancho fijo */
+    width: 150px;
+
+    /* Alto fijo */
+    height: 100px;
+
+    /* Ajusta la imagen sin deformarla */
+    object-fit: cover;
+}
+
+/* ================================================= */
+/* EJERCICIO 4 */
+/* ================================================= */
+
+.dashboard {
+
+    /* Activa Grid */
+    display: grid;
+
+    /* Crea 2 filas */
+    grid-template-rows: repeat(2, 15px);
+
+    /* Crea 3 columnas */
+    grid-template-columns: repeat(3, 15px);
+
+    /* Espacio entre cajas */
+    gap: 10px;
+}
